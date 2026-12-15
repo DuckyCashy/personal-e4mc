@@ -27,4 +27,4 @@ jobs:
         uses: gradle/actions/setup-gradle@v4
 
       - name: Build modern Fabric artifact
-        run: ./gradlew :fabric:modernRemapJar --no-daemon
+        run: bash ./gradlew :fabric:modernRemapJar --no-daemon
