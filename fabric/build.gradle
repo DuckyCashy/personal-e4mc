@@ -98,9 +98,7 @@ if (hasProperty("skyevenToken")) {
             }
         }
 
-        // See https://docs.gradle.org/current/userguide/publishing_maven.html for information on how to set up publishing.
         repositories {
-            // Add repositories to publish to here.
             maven {
                 url "https://sg.storage.bunnycdn.com/skyeven"
                 credentials(HttpHeaderCredentials) {
@@ -125,7 +123,6 @@ publishMods {
     version = project.version + "-fabric"
     displayName = "[Fabric -1.21.11] $project.version"
 
-    // Uncomment your desired platform(s)
     curseforge {
         accessToken = project.curseforgeApiToken
         projectId = project.curseforgeId
@@ -177,7 +174,8 @@ publishMods {
         minecraftVersions.addAll(
                 "26.1", "26.1.1", "26.1.2",
                 "26.2",
-                "26.3"
+                "26.3",
+                "26.4"
         )
 
         requires {
@@ -201,7 +199,8 @@ publishMods {
         minecraftVersions.addAll(
                 "26.1", "26.1.1", "26.1.2",
                 "26.2",
-                "26.3"
+                "26.3",
+                "26.4"
         )
 
         requires {
